@@ -7,7 +7,7 @@
 
          
 <p align="center"> 
-        &nbsp;&nbsp; im newgen to all this so please be patient!! perchance sign my ata 👀
+        &nbsp;&nbsp; im newgen to all this ponytown stuff so please be patient!! perchance sign my ata 👀
         <p align="center"> 
         &nbsp;&nbsp;
         Im quite talkative so please dont be afraid to talk to me or approach !!
